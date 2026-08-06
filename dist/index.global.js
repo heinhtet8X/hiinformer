@@ -324,14 +324,15 @@ var notify = (() => {
   background: transparent !important;
   border: none !important;
   outline: none !important;
-  opacity: 0.75;
+  color: #0f172a !important;
+  opacity: 0.85;
   transition: opacity 0.2s ease, background 0.2s ease, transform 0.2s ease;
   z-index: 10;
 }
 
 .toast.toast-container .toast-close-btn:hover {
   opacity: 1;
-  background: rgba(0, 0, 0, 0.08) !important;
+  background: rgba(15, 23, 42, 0.08) !important;
   transform: scale(1.05);
 }
 
@@ -339,6 +340,7 @@ var notify = (() => {
   width: 14px;
   height: 14px;
   display: block;
+  stroke: #0f172a !important;
 }
 
 .toast.toast-container .toast-body {
@@ -360,8 +362,7 @@ var notify = (() => {
 }
 .toast.toast-success.toast-container .toast-content-title { color: #14532d; }
 .toast.toast-success.toast-container .toast-content-message { color: #166534; }
-.toast.toast-success.toast-container .toast-icon-badge,
-.toast.toast-success.toast-container .toast-close-btn { color: #15803d; }
+.toast.toast-success.toast-container .toast-icon-badge { color: #15803d; }
 
 .toast.toast-info.toast-container {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(240, 249, 255, 0.88));
@@ -369,8 +370,7 @@ var notify = (() => {
 }
 .toast.toast-info.toast-container .toast-content-title { color: #0c4a6e; }
 .toast.toast-info.toast-container .toast-content-message { color: #0369a1; }
-.toast.toast-info.toast-container .toast-icon-badge,
-.toast.toast-info.toast-container .toast-close-btn { color: #0284c7; }
+.toast.toast-info.toast-container .toast-icon-badge { color: #0284c7; }
 
 .toast.toast-warning.toast-container {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(255, 251, 235, 0.88));
@@ -378,8 +378,7 @@ var notify = (() => {
 }
 .toast.toast-warning.toast-container .toast-content-title { color: #78350f; }
 .toast.toast-warning.toast-container .toast-content-message { color: #92400e; }
-.toast.toast-warning.toast-container .toast-icon-badge,
-.toast.toast-warning.toast-container .toast-close-btn { color: #d97706; }
+.toast.toast-warning.toast-container .toast-icon-badge { color: #d97706; }
 
 .toast.toast-danger.toast-container {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(254, 242, 242, 0.88));
@@ -387,8 +386,7 @@ var notify = (() => {
 }
 .toast.toast-danger.toast-container .toast-content-title { color: #7f1d1d; }
 .toast.toast-danger.toast-container .toast-content-message { color: #991b1b; }
-.toast.toast-danger.toast-container .toast-icon-badge,
-.toast.toast-danger.toast-container .toast-close-btn { color: #dc2626; }
+.toast.toast-danger.toast-container .toast-icon-badge { color: #dc2626; }
 
 .toast.toast-default.toast-container {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(243, 244, 254, 0.88));
@@ -396,8 +394,7 @@ var notify = (() => {
 }
 .toast.toast-default.toast-container .toast-content-title { color: #1e1b4b; }
 .toast.toast-default.toast-container .toast-content-message { color: #3730a3; }
-.toast.toast-default.toast-container .toast-icon-badge,
-.toast.toast-default.toast-container .toast-close-btn { color: #4f46e5; }
+.toast.toast-default.toast-container .toast-icon-badge { color: #4f46e5; }
 
 /* Confirm Dialog Styles */
 body.hide-scrollable { overflow: hidden; }
