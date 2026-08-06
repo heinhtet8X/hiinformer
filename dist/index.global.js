@@ -261,7 +261,7 @@ var notify = (() => {
   background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  position: relative;
+  position: relative !important;
   border: 1px solid rgba(255, 255, 255, 0.7);
   box-shadow: 
     0 16px 36px -8px rgba(0, 0, 0, 0.16),
@@ -280,16 +280,13 @@ var notify = (() => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
   width: 100%;
-  position: relative;
 }
 
 .toast.toast-container .toast-header .toast-title-group {
   display: flex;
   align-items: center;
   gap: 10px;
-  flex: 1;
   padding-right: 32px;
 }
 
@@ -311,30 +308,30 @@ var notify = (() => {
 }
 
 .toast.toast-container .toast-close-btn {
-  all: unset;
-  box-sizing: border-box;
-  position: absolute;
-  top: 16px;
-  right: 18px;
-  width: 26px;
-  height: 26px;
-  min-width: 26px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
+  all: unset !important;
+  box-sizing: border-box !important;
+  position: absolute !important;
+  top: 14px !important;
+  right: 14px !important;
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
   background: transparent !important;
   border: none !important;
   outline: none !important;
-  opacity: 0.7;
+  opacity: 0.75;
   transition: opacity 0.2s ease, background 0.2s ease, transform 0.2s ease;
   z-index: 10;
 }
 
 .toast.toast-container .toast-close-btn:hover {
   opacity: 1;
-  background: rgba(0, 0, 0, 0.07) !important;
+  background: rgba(0, 0, 0, 0.08) !important;
   transform: scale(1.05);
 }
 
