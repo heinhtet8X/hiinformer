@@ -243,10 +243,43 @@ var injectStyles = () => {
 
 .toast-main.toast-top-start { left: 20px; top: 20px; }
 .toast-main.toast-top-end { right: 20px; top: 20px; }
-.toast-main.toast-top-center { top: 20px; left: 50%; transform: translateX(-50%); }
+.toast-main.toast-top-center { top: 20px; left: 0; right: 0; margin-inline: auto; width: fit-content; }
 .toast-main.toast-bottom-start { left: 20px; bottom: 20px; }
 .toast-main.toast-bottom-end { right: 20px; bottom: 20px; }
-.toast-main.toast-bottom-center { bottom: 20px; left: 50%; transform: translateX(-50%); }
+.toast-main.toast-bottom-center { bottom: 20px; left: 0; right: 0; margin-inline: auto; width: fit-content; }
+
+@media (max-width: 480px) {
+  .toast-main {
+    min-width: 0;
+    max-width: none;
+    width: auto;
+    padding: 0;
+    gap: 10px;
+    box-sizing: border-box;
+  }
+
+  .toast-main.toast-top-start,
+  .toast-main.toast-top-end,
+  .toast-main.toast-top-center {
+    left: 10px;
+    right: 10px;
+    top: 10px;
+    margin-inline: 0;
+    width: auto;
+    transform: none;
+  }
+
+  .toast-main.toast-bottom-start,
+  .toast-main.toast-bottom-end,
+  .toast-main.toast-bottom-center {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    margin-inline: 0;
+    width: auto;
+    transform: none;
+  }
+}
 
 .toast {
   font-family: var(--h-font-family);
@@ -353,6 +386,26 @@ var injectStyles = () => {
   line-height: 1.58;
   font-weight: 450;
   letter-spacing: -0.005em;
+}
+
+@media (max-width: 480px) {
+  .toast.toast-container {
+    padding: 12px 14px;
+    border-radius: 14px;
+  }
+
+  .toast.toast-container .toast-header .toast-title-group .toast-content-title {
+    font-size: 14px;
+  }
+
+  .toast.toast-container .toast-body {
+    margin-top: 6px;
+  }
+
+  .toast.toast-container .toast-body .toast-content-message {
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
 }
 
 /* Status White Glass Themes */

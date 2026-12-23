@@ -1,6 +1,6 @@
 {
   "name": "hiinformer",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "Ultra-sleek Glass UI toast notifications and confirm dialogs in a zero-config single package.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -20,11 +20,25 @@
   ],
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs,iife --globalName notify --dts && cpy 'src/**/*.css' dist && cpy 'dist/index.global.js' demo",
-    "publish-package": "npm publish --access public",
-    "test": "echo \"No tests\""
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "publish-package": "npm publish --access public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heinhtet8X/hiinformer.git"
+  },
+  "homepage": "https://github.com/heinhtet8X/hiinformer#readme",
+  "bugs": {
+    "url": "https://github.com/heinhtet8X/hiinformer/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "keywords": [
     "toast notification",
